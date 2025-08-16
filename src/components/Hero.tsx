@@ -119,7 +119,7 @@ export default function Hero() {
             className="flex justify-center space-x-6 mt-8"
           >
             <a
-              href="https://linkedin.com/in/praveen-kumar"
+              href="https://www.linkedin.com/in/praveen-kumar-847808208/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-foreground/70 hover:text-primary-foreground transition-smooth hover:scale-110"
@@ -127,7 +127,7 @@ export default function Hero() {
               <Linkedin className="w-6 h-6" />
             </a>
             <a
-              href="https://github.com/praveenkumar"
+              href="https://github.com/PraveenBaghelMaurya"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-foreground/70 hover:text-primary-foreground transition-smooth hover:scale-110"
@@ -135,7 +135,7 @@ export default function Hero() {
               <Github className="w-6 h-6" />
             </a>
             <a
-              href="https://leetcode.com/praveenkumar"
+              href="https://leetcode.com/u/PraveenBaghelMaurya/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-foreground/70 hover:text-primary-foreground transition-smooth hover:scale-110"

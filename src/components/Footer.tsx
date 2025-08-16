@@ -29,17 +29,17 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: Linkedin,
-      href: 'https://linkedin.com/in/praveen-kumar',
+      href: 'https://www.linkedin.com/in/praveen-kumar-847808208/',
       label: 'LinkedIn',
     },
     {
       icon: Github,
-      href: 'https://github.com/praveenkumar',
+      href: 'https://github.com/PraveenBaghelMaurya',
       label: 'GitHub',
     },
     {
       icon: Code,
-      href: 'https://leetcode.com/praveenkumar',
+      href: 'https://leetcode.com/u/PraveenBaghelMaurya/',
       label: 'LeetCode',
     },
   ];

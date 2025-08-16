@@ -10,33 +10,33 @@ All colors MUST be HSL.
   :root {
     /* Base colors */
     --background: 0 0% 100%;
-    --foreground: 224 71.4% 4.1%;
+    --foreground: 240 10% 3.9%;
     
     /* Card colors */
     --card: 0 0% 100%;
-    --card-foreground: 224 71.4% 4.1%;
+    --card-foreground: 240 10% 3.9%;
     
     /* Popover colors */
     --popover: 0 0% 100%;
-    --popover-foreground: 224 71.4% 4.1%;
+    --popover-foreground: 240 10% 3.9%;
     
-    /* Primary brand colors - Modern blue */
-    --primary: 221.2 83.2% 53.3%;
-    --primary-foreground: 210 40% 98%;
-    --primary-glow: 221.2 83.2% 63.3%;
+    /* Primary brand colors - Purple theme like reference */
+    --primary: 270 91% 65%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 270 91% 75%;
     
-    /* Secondary colors - Elegant purple */
+    /* Secondary colors */
     --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary-foreground: 240 10% 3.9%;
     
     /* Muted colors */
     --muted: 220 14.3% 95.9%;
     --muted-foreground: 220 8.9% 46.1%;
     
     /* Accent colors - Purple accent */
-    --accent: 262.1 83.3% 57.8%;
-    --accent-foreground: 210 40% 98%;
-    --accent-glow: 262.1 83.3% 67.8%;
+    --accent: 270 91% 65%;
+    --accent-foreground: 0 0% 98%;
+    --accent-glow: 270 91% 75%;
     
     /* Destructive colors */
     --destructive: 0 84.2% 60.2%;
@@ -75,35 +75,35 @@ All colors MUST be HSL.
   }
 
   .dark {
-    /* Base colors */
-    --background: 224 71.4% 4.1%;
-    --foreground: 210 40% 98%;
+    /* Base colors - Very dark background like in reference */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
     
     /* Card colors */
-    --card: 224 71.4% 4.1%;
-    --card-foreground: 210 40% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
     
     /* Popover colors */
-    --popover: 224 71.4% 4.1%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
     
-    /* Primary brand colors */
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 224 71.4% 4.1%;
-    --primary-glow: 217.2 91.2% 69.8%;
+    /* Primary brand colors - Purple accent like in reference */
+    --primary: 270 91% 65%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 270 91% 75%;
     
     /* Secondary colors */
-    --secondary: 222.2 84% 4.9%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
     
     /* Muted colors */
-    --muted: 223 47% 11%;
-    --muted-foreground: 215.4 16.3% 56.9%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
     
-    /* Accent colors */
-    --accent: 263.4 70% 50.4%;
-    --accent-foreground: 210 40% 98%;
-    --accent-glow: 263.4 70% 60.4%;
+    /* Accent colors - Vibrant purple like in reference */
+    --accent: 270 91% 65%;
+    --accent-foreground: 0 0% 98%;
+    --accent-glow: 270 91% 75%;
     
     /* Destructive colors */
     --destructive: 0 62.8% 30.6%;
