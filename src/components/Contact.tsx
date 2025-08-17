@@ -10,6 +10,7 @@ import { useToast } from '@/hooks/use-toast';
 import emailjs from '@emailjs/browser';
 
 export default function Contact() {
+  
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -42,9 +43,9 @@ export default function Contact() {
 
     try {
       // EmailJS configuration - You'll need to set these up
-      const serviceId = 'your_service_id';
-      const templateId = 'your_template_id';
-      const publicKey = 'your_public_key';
+      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+      const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+      const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       const templateParams = {
         from_name: formData.name,
@@ -54,7 +55,7 @@ export default function Contact() {
       };
 
       // Uncomment when EmailJS is configured
-      // await emailjs.send(serviceId, templateId, templateParams, publicKey);
+      await emailjs.send(serviceId, templateId, templateParams, publicKey);
 
       // For now, just show success message
       toast({
